@@ -1,6 +1,6 @@
 # Social Link Hub
 
-A minimalist, mobile-first link hub page built with pure HTML and CSS. Features a glassmorphism design with smooth animations.
+A minimalist, mobile-first link hub page built with pure HTML and CSS.
 
 ## Preview
 
@@ -8,12 +8,11 @@ A minimalist, mobile-first link hub page built with pure HTML and CSS. Features 
 
 ## Features
 
-- **Pure HTML & CSS** - No JavaScript or frameworks
-- **Mobile-first** - Responsive design that works on all devices
-- **Glassmorphism UI** - Modern translucent design with blur effects
-- **Semantic HTML** - Proper use of HTML5 elements for accessibility
-- **CSS Variables** - Easy customization through CSS custom properties
-- **Smooth Animations** - Subtle hover effects and entrance animations
+- Pure HTML & CSS - No JavaScript or frameworks
+- Mobile-first responsive design
+- Dark theme with glassmorphism UI
+- Smooth hover animations
+- Semantic HTML for accessibility
 
 ## Tech Stack
 
@@ -31,13 +30,13 @@ A minimalist, mobile-first link hub page built with pure HTML and CSS. Features 
 
 ## Customization
 
-Edit the CSS variables in `style.css` to change colors:
+Edit the CSS variables in `style.css`:
 
 ```css
 :root {
-    --color-bg: #0f0f23;
-    --color-accent: #a855f7;
-    --color-accent-pink: #ec4899;
+    --color-bg: #000000;
+    --color-accent: #1d9bf0;
+    --color-text: #e7e9ea;
 }
 ```
 
@@ -51,4 +50,3 @@ Edit the CSS variables in `style.css` to change colors:
 ## License
 
 MIT
-
