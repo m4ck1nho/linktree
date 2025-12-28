@@ -4,7 +4,7 @@ A minimalist, mobile-first link hub page built with pure HTML and CSS.
 
 ## Preview
 
-![Preview](https://raw.githubusercontent.com/m4ck1nho/linktree/main/preview.png)
+![Preview](https://raw.githubusercontent.com/m4ck1nho/linktree/main/preview.png?v=2)
 
 ## Features
 
